@@ -1,2 +1,0 @@
-# Qplanets-Tracker
-For Ramsheed
